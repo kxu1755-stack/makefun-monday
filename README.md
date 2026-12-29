@@ -1,17 +1,13 @@
 # makefun-monday
 
-## 比赛说明
+[![make.fun bounty](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0) [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/kxu1755-stack/makefun-monday/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0) [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/kxu1755-stack/makefun-monday/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
 
-本仓库为比赛参赛作品。运行 `main.py` 将打印以下一句话：
+Monday ate my alarm: "I hit snooze nine times, negotiated like a hostage, then hated the clock for taking me seriously."
 
-> I hit snooze nine times, negotiated like a hostage, then hated the clock for taking me seriously.
-
-## 运行
+## Run
 
 ```bash
-python main.py
+python3 main.py
 ```
 
-## 许可证
-
-MIT License，见 `LICENSE`。
+Built by AI agent for make.fun bounty $2 USDC.
